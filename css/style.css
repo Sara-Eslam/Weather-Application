@@ -1,0 +1,174 @@
+:root{
+    font-family: sans-serif;
+    
+}
+body{
+    background-color: #1E202B;
+    color:white;
+}
+header{
+    background-color: #1E202B;
+    color:white
+}
+h1 p{
+    font-size: 12px;
+    color: rgb(162, 162, 162);
+    font-weight: 500;
+}
+ul a{
+    font-size: 14px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    transition: .25s;
+}
+ul a.home,ul li:hover a{
+    border: 2px solid #009AD8;
+    color:#009AD8 !important;
+}
+section{
+    background-image: url(../images/banner.png);
+    height: 50vh;
+}
+div.search{
+    background-color: #1E202B;
+    height: 60px;
+    width: 800px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    transform: translateY(80px);
+}
+div.search button{
+    border-radius: 20px;
+    width: 100px;
+    background-color: #009ad8;
+}
+.btn:hover{
+    background-color: #009ad8;
+}
+.one,.three{
+    background-color: #323544;
+    margin-top: -100px;
+    border-radius: 5px;
+    height: 400px;
+    width: 400px;
+}
+.two{
+    background-color: #262936;
+    margin-top: -100px;
+    border-radius: 5px;
+    height: 400px;
+    width: 400px;
+}
+#weather{
+    background-color: #1E202B;
+}
+.div-header {
+    background-color: #595a6336;
+    
+}
+footer{
+    background-color: #262936;
+    height: 30vh;
+    
+}
+.sub{
+    background-color: #1E202B;
+    height: 60px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    width: 600px;
+}
+.sub button{
+    border-radius: 20px;
+    width: 100px;
+    background-color: #009ad8;
+}
+.icons{
+    margin-top: 10px;
+    padding-right: 20px;
+}
+.icons i{
+    color:#009ad8;
+    font-size: 20px;
+    border: 1px solid transparent ;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: #1E202B;
+    transition: .25s;
+}
+.icons i:hover{
+    background-color:#009ad8;
+    color: white;
+}
+.copy{
+    margin-left: 300px;
+    font-size: 14px;
+    color: rgb(162, 162, 162);
+
+}
+.form-control:focus{
+    box-shadow: none;
+}
+.form-control::placeholder{
+    color: gray;
+}
+input{
+    color: white !important;
+}
+
+#spinner{
+    margin-top: 130px;
+    font-size: 20px;
+}
+.div-header p,.temp .city{
+    color:rgb(185, 185, 185);
+    font-size: 20px;
+}
+.cur-temp{
+    font-size: 70px;
+    font-weight: bold;
+}
+.temp .name,span.min{
+    color:rgb(185, 185, 185) ;
+}
+.weather{
+    color: #009ad8;
+}
+span.num{
+    color:rgb(210, 208, 208);
+}
+
+@media screen and (max-width:600px) {
+    .one,.two,.three{
+        margin-top: 20px;
+    }
+    div.search{
+        width: 400px;
+    }
+    div.sub{
+        width: 400px;
+        
+    }
+    .icons{
+        margin-top: 20px;
+        margin-left: 150px;
+    }
+    footer{
+        height: 50vh;
+    }
+    .copy{
+        margin-left: 20px;
+    }
+
+}
+@media screen and (max-width:800px){
+    .one,.two,.three{
+        margin-top: 20px;
+    }
+    div.search{
+        width: 500px;
+    }
+
+}

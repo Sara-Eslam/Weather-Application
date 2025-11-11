@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class=" d-flex justify-content-around align-items-center py-5 flex-wrap">
+        <div class="logo d-flex align-items-center">
+            <div class="img-logo w-25"><img src="./images/logo@2x.png" class="w-100" alt=""></div>
+            <div class="ms-3">
+                <h1 class="h6 mt-2">Weather<p>tagline goes here</p></h1>
+                
+            </div>
+        </div>
+        <div class="links ">
+            <ul class=" d-flex list-unstyled flex-wrap mt-2 mt-md-0">
+                <li><a href="#" class=" text-decoration-none home ms-4 py-1 px-3">Home</a></li>
+                <li><a href="#" class=" text-decoration-none text-white ms-4 py-1 px-3">News</a></li>
+                <li><a href="#" class=" text-decoration-none text-white ms-4 py-1 px-3">Live cameras</a></li>
+                <li><a href="#" class=" text-decoration-none text-white ms-4 py-1 px-3">Photo</a></li>
+                <li><a href="#" class=" text-decoration-none text-white ms-4 py-1 px-3">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <section class="back-img">
+        <div class="search  px-2 m-auto d-flex justify-content-between  py-1">
+            <input type="text" placeholder="Find Your Location..." class="form-control w-50 bg-transparent border-0 px-2">
+            <p class=" text-danger alert me-3 d-none">Please Enter Valid City Name</p>
+            <button class="btn text-white find">Find</button>
+            
+        </div>
+        
+        <div id="spinner" class=" text-center d-none"><i class=" fa-solid fa-spinner fa-spin"></i></div>
+    </section>
+    
+    <div id="weather" class="container ">
+        <div class="row d-flex justify-content-center">
+        </div>
+    </div>
+
+
+
+<footer class="mt-5">
+    <div class="d-flex pt-5 justify-content-evenly flex-column flex-md-row mt-5">
+        <div class="sub  p-1 d-flex justify-content-between ms-5">
+            <input type="text" placeholder="Enter Your Email to Subscripe..." class=" form-control bg-transparent border-0 px-2">
+            <button class="btn text-white">Subscripe</button>
+            
+    </div>
+    <div>
+        <div class="icons  d-flex">
+            <i class="fa-brands fa-facebook-f me-3 d-flex justify-content-center align-items-center"></i>
+            <i class="fa-brands fa-twitter me-3  d-flex justify-content-center align-items-center"></i>
+            <i class="fa-brands fa-google me-3  d-flex justify-content-center align-items-center"></i>
+            <i class="fa-brands fa-pinterest-p  d-flex justify-content-center align-items-center"></i>
+
+        </div>
+    </div>
+    </div>
+    <p class="copy mt-4"> Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
+
+
+
